@@ -1,0 +1,51 @@
+{
+  "name": "metabolism/geo-optimizer-core",
+  "type": "library",
+  "license": "GPL-3.0-or-later",
+  "description": "Moteur PHP agnostique d'optimisation GEO, RAG multi-providers (AWS Bedrock, Azure OpenAI...), extraction HTML vers Markdown, llms.txt et conformité EU AI Act pour WordPress et Drupal.",
+  "keywords": [
+    "geo",
+    "rag",
+    "llms-txt",
+    "markdown",
+    "llm",
+    "wordpress",
+    "drupal"
+  ],
+  "authors": [
+    {
+      "name": "Jérome Barbato",
+      "email": "jerome.barbato@gmail.com",
+      "homepage": "https://github.com/jerome-barbato"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "GeoOptimizer\\Core\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.2",
+    "ext-dom": "*",
+    "ext-libxml": "*",
+    "ext-mbstring": "*",
+    "ext-openssl": "*",
+    "league/html-to-markdown": "^5.2"
+  },
+  "extra": {
+    "branch-alias": {
+      "dev-main": "1.0.x-dev"
+    }
+  },
+  "scripts": {
+    "test": "@php tests/run.php",
+    "install-aws": "@composer --working-dir=lib/aws install --no-dev -o"
+  },
+  "archive": {
+    "exclude": [
+      "/vendor",
+      "/composer.lock",
+      "/.git"
+    ]
+  }
+}

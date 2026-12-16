@@ -1,0 +1,31 @@
+{
+  "require": {
+    "php": ">=8.2",
+    "aws/aws-sdk-php": "^3.402"
+  },
+  "extra": {
+    "aws/aws-sdk-php": [
+      "Bedrock",
+      "BedrockRuntime",
+      "BedrockAgentRuntime",
+      "BedrockAgent",
+      "S3"
+    ]
+  },
+  "config": {
+    "optimize-autoloader": true,
+    "classmap-authoritative": true,
+    "apcu-autoloader": true,
+    "preferred-install": {
+      "*": "dist"
+    },
+    "platform": {
+      "php": "8.2"
+    }
+  },
+  "scripts": {
+    "pre-autoload-dump": [
+      "Aws\\Script\\Composer\\Composer::removeUnusedServices"
+    ]
+  }
+}

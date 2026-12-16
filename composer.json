@@ -1,0 +1,40 @@
+{
+  "name": "metabolism/geo-optimizer-wp",
+  "type": "wordpress-plugin",
+  "license": "GPL-3.0-or-later",
+  "description": "Adaptateur WordPress léger pour GEO Optimizer Core (Gutenberg/ACF, Yoast SEO, llms.txt, endpoints .md et AWS Bedrock RAG).",
+  "keywords": [
+    "plugin",
+    "wordpress",
+    "geo",
+    "rag",
+    "llms-txt"
+  ],
+  "authors": [
+    {
+      "name": "Jérome Barbato",
+      "email": "jerome.barbato@gmail.com",
+      "homepage": "https://github.com/jerome-barbato"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "GeoOptimizer\\": "src/"
+    }
+  },
+  "extra": {
+    "branch-alias": {
+      "dev-main": "1.0.x-dev"
+    }
+  },
+  "require": {
+    "php": ">=8.2",
+    "metabolism/geo-optimizer-core": "1.0.x-dev"
+  },
+  "suggest": {
+    "aws/aws-sdk-php": "Requis uniquement pour le connecteur AWS"
+  },
+  "scripts": {
+    "test": "@php tests/run.php"
+  }
+}

@@ -1,0 +1,159 @@
+{
+    "packages": [
+        {
+            "name": "league/html-to-markdown",
+            "version": "5.2.5",
+            "version_normalized": "5.2.5.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/thephpleague/html-to-markdown.git",
+                "reference": "28f003794669dd58997a480e569422f499342b0e"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/thephpleague/html-to-markdown/zipball/28f003794669dd58997a480e569422f499342b0e",
+                "reference": "28f003794669dd58997a480e569422f499342b0e",
+                "shasum": ""
+            },
+            "require": {
+                "ext-dom": "*",
+                "ext-xml": "*",
+                "php": "^7.2.5 || ^8.0"
+            },
+            "require-dev": {
+                "mikehaertl/php-shellcommand": "^1.1.0",
+                "phpstan/phpstan": "^1.8.8 || ^2.0",
+                "phpunit/phpunit": "^8.5 || ^9.2 || ^10.5 || ^11.0 || ^12.0 || ^13.0",
+                "scrutinizer/ocular": "^1.6",
+                "symfony/process": "^5.4 || ^6.0 || ^7.0 || ^8.0",
+                "unleashedtech/php-coding-standard": "^2.7 || ^3.0",
+                "vimeo/psalm": "^4.22 || ^5.0 || ^6.0"
+            },
+            "time": "2026-12-16T12:23:52+00:00",
+            "bin": [
+                "bin/html-to-markdown"
+            ],
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "5.3-dev"
+                }
+            },
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "League\\HTMLToMarkdown\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Colin O'Dell",
+                    "email": "colinodell@gmail.com",
+                    "homepage": "https://www.colinodell.com",
+                    "role": "Lead Developer"
+                },
+                {
+                    "name": "Nick Cernis",
+                    "email": "nick@cern.is",
+                    "homepage": "http://modernnerd.net",
+                    "role": "Original Author"
+                }
+            ],
+            "description": "An HTML-to-markdown conversion helper for PHP",
+            "homepage": "https://github.com/thephpleague/html-to-markdown",
+            "keywords": [
+                "html",
+                "markdown"
+            ],
+            "support": {
+                "issues": "https://github.com/thephpleague/html-to-markdown/issues",
+                "source": "https://github.com/thephpleague/html-to-markdown/tree/5.2.5"
+            },
+            "funding": [
+                {
+                    "url": "https://www.colinodell.com/sponsor",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://www.paypal.me/colinpodell/10.00",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/colinodell",
+                    "type": "github"
+                }
+            ],
+            "install-path": "../league/html-to-markdown"
+        },
+        {
+            "name": "metabolism/geo-optimizer-core",
+            "version": "1.0.x-dev",
+            "version_normalized": "1.0.9999999.9999999-dev",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/metabolism/geo-optimizer-core.git",
+                "reference": "66f7ffd60c7c13d5c4db25f276cf3aa42da14f3c"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/metabolism/geo-optimizer-core/zipball/66f7ffd60c7c13d5c4db25f276cf3aa42da14f3c",
+                "reference": "66f7ffd60c7c13d5c4db25f276cf3aa42da14f3c",
+                "shasum": ""
+            },
+            "require": {
+                "ext-dom": "*",
+                "ext-libxml": "*",
+                "ext-mbstring": "*",
+                "ext-openssl": "*",
+                "league/html-to-markdown": "^5.2",
+                "php": ">=8.2"
+            },
+            "time": "2026-12-16T16:25:40+00:00",
+            "default-branch": true,
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-main": "1.0.x-dev"
+                }
+            },
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "GeoOptimizer\\Core\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Jérome Barbato",
+                    "email": "jerome.barbato@gmail.com",
+                    "homepage": "https://github.com/jerome-barbato"
+                }
+            ],
+            "description": "Moteur PHP agnostique d'optimisation GEO, RAG multi-providers (AWS Bedrock, Azure OpenAI...), extraction HTML vers Markdown, llms.txt et conformité EU AI Act pour WordPress et Drupal.",
+            "keywords": [
+                "drupal",
+                "geo",
+                "llm",
+                "llms-txt",
+                "markdown",
+                "rag",
+                "wordpress"
+            ],
+            "support": {
+                "issues": "https://github.com/metabolism/geo-optimizer-core/issues",
+                "source": "https://github.com/metabolism/geo-optimizer-core/tree/1.0.x"
+            },
+            "install-path": "../metabolism/geo-optimizer-core"
+        }
+    ],
+    "dev": true,
+    "dev-package-names": []
+}

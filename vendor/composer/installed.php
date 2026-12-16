@@ -1,0 +1,41 @@
+<?php return array(
+    'root' => array(
+        'name' => 'metabolism/geo-optimizer',
+        'pretty_version' => '1.0.0+no-version-set',
+        'version' => '1.0.0.0',
+        'reference' => null,
+        'type' => 'wordpress-plugin',
+        'install_path' => __DIR__ . '/../../',
+        'aliases' => array(),
+        'dev' => true,
+    ),
+    'versions' => array(
+        'league/html-to-markdown' => array(
+            'pretty_version' => '5.2.5',
+            'version' => '5.2.5.0',
+            'reference' => '28f003794669dd58997a480e569422f499342b0e',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../league/html-to-markdown',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'metabolism/geo-optimizer' => array(
+            'pretty_version' => '1.0.0+no-version-set',
+            'version' => '1.0.0.0',
+            'reference' => null,
+            'type' => 'wordpress-plugin',
+            'install_path' => __DIR__ . '/../../',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'metabolism/geo-optimizer-core' => array(
+            'pretty_version' => '1.0.x-dev',
+            'version' => '1.0.9999999.9999999-dev',
+            'reference' => '66f7ffd60c7c13d5c4db25f276cf3aa42da14f3c',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../metabolism/geo-optimizer-core',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+    ),
+);
