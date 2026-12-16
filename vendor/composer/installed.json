@@ -96,12 +96,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/metabolism/geo-optimizer-core.git",
-                "reference": "66f7ffd60c7c13d5c4db25f276cf3aa42da14f3c"
+                "reference": "7963d3a42f02ca383c8383ef8c44401a16fdaf13"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/metabolism/geo-optimizer-core/zipball/66f7ffd60c7c13d5c4db25f276cf3aa42da14f3c",
-                "reference": "66f7ffd60c7c13d5c4db25f276cf3aa42da14f3c",
+                "url": "https://api.github.com/repos/metabolism/geo-optimizer-core/zipball/7963d3a42f02ca383c8383ef8c44401a16fdaf13",
+                "reference": "7963d3a42f02ca383c8383ef8c44401a16fdaf13",
                 "shasum": ""
             },
             "require": {
@@ -112,12 +112,12 @@
                 "league/html-to-markdown": "^5.2",
                 "php": ">=8.2"
             },
-            "time": "2026-12-16T16:25:40+00:00",
+            "time": "2026-12-16T16:45:28+00:00",
             "default-branch": true,
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-main": "1.0.x-dev"
+                    "dev-1.0.x": "1.0.x-dev"
                 }
             },
             "installation-source": "dist",

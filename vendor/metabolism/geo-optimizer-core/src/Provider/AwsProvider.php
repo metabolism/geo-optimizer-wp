@@ -29,6 +29,8 @@ class AwsProvider implements ProviderInterface
         private readonly GeoConfig $config,
         private readonly ?\Closure $onTokenUsage = null
     ) {
+
+        $this->ensureAwsSdkLoaded();
     }
 
     public function isVectorConfigured(): bool
@@ -534,8 +536,6 @@ class AwsProvider implements ProviderInterface
 
     private function getClientArguments(): array
     {
-        $this->ensureAwsSdkLoaded();
-
         $accessKey = trim((string) $this->config->providerSetting('aws_access_key_id', ''));
         $secretKey = trim((string) $this->config->providerSetting('aws_secret_access_key', ''));
         $region    = trim((string) $this->config->providerSetting('aws_region', 'eu-west-1')) ?: 'eu-west-1';

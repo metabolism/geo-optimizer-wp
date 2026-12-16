@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e1554ffff45442d1adf3d70fddbe9d1c",
+    "content-hash": "f45fdefecfa909bb6e820b0ed314848c",
     "packages": [
         {
             "name": "league/html-to-markdown",
@@ -98,12 +98,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/metabolism/geo-optimizer-core.git",
-                "reference": "66f7ffd60c7c13d5c4db25f276cf3aa42da14f3c"
+                "reference": "7963d3a42f02ca383c8383ef8c44401a16fdaf13"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/metabolism/geo-optimizer-core/zipball/66f7ffd60c7c13d5c4db25f276cf3aa42da14f3c",
-                "reference": "66f7ffd60c7c13d5c4db25f276cf3aa42da14f3c",
+                "url": "https://api.github.com/repos/metabolism/geo-optimizer-core/zipball/7963d3a42f02ca383c8383ef8c44401a16fdaf13",
+                "reference": "7963d3a42f02ca383c8383ef8c44401a16fdaf13",
                 "shasum": ""
             },
             "require": {
@@ -118,7 +118,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-main": "1.0.x-dev"
+                    "dev-1.0.x": "1.0.x-dev"
                 }
             },
             "autoload": {
@@ -151,7 +151,7 @@
                 "issues": "https://github.com/metabolism/geo-optimizer-core/issues",
                 "source": "https://github.com/metabolism/geo-optimizer-core/tree/1.0.x"
             },
-            "time": "2026-12-16T16:25:40+00:00"
+            "time": "2026-12-16T16:45:28+00:00"
         }
     ],
     "packages-dev": [],

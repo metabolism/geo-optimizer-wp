@@ -92,7 +92,7 @@ class Post
 
                     <?php if (Plugin::is_enabled() && current_user_can('edit_post', $post->ID)): ?>
                         <button type="button" class="button button-primary" id="btn-geo-audit-exports" data-post-id="<?= (int) $post->ID ?>">
-                            🔍 Auditer le rendu HTML / Markdown
+                            Auditer le rendu HTML / Markdown
                         </button>
                     <?php endif; ?>
                 </div>
