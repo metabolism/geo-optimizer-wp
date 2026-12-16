@@ -179,7 +179,7 @@ class Metabox
                     <div class="geo-notice-header">
                         <strong>Relecture requise</strong>
                         <button type="button" class="button button-small" id="btn-geo-validate-review">
-                            <span class="dashicons dashicons-yes geo-icon-inline"></span> Valider
+                            Valider
                         </button>
                     </div>
                     <p class="geo-notice-text">Les blocs générés restent masqués au public jusqu'à validation.</p>
